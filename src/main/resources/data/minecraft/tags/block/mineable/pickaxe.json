@@ -1,0 +1,15 @@
+{
+ "values": [
+  "cogworks:hand_crank",
+  "cogworks:shaft",
+  "cogworks:cogwheel",
+  "cogworks:large_cogwheel",
+  "cogworks:gearbox",
+  "cogworks:clutch",
+  "cogworks:one_way_coupler",
+  "cogworks:water_wheel",
+  "cogworks:windmill",
+  "cogworks:flywheel",
+  "cogworks:power_lamp"
+ ]
+}

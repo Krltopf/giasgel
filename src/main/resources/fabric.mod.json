@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "cogworks",
+	"version": "${version}",
+	"name": "Cogworks",
+	"description": "A small original rotational power mod: cranks, shafts, cogwheels, gearboxes, water wheels, windmills and more.",
+	"authors": ["Karu"],
+	"license": "MIT",
+	"icon": "assets/cogworks/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["dev.cogworks.Cogworks"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

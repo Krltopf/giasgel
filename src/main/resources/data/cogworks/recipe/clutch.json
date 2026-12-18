@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "redstone",
+ "pattern": [
+  "S",
+  "R",
+  "S"
+ ],
+ "key": {
+  "S": "cogworks:shaft",
+  "R": "minecraft:redstone"
+ },
+ "result": {
+  "id": "cogworks:clutch",
+  "count": 1
+ }
+}

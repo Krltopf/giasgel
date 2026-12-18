@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "redstone",
+ "pattern": [
+  " S ",
+  "SCS",
+  " S "
+ ],
+ "key": {
+  "S": "cogworks:shaft",
+  "C": "cogworks:cogwheel"
+ },
+ "result": {
+  "id": "cogworks:gearbox",
+  "count": 1
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "block.cogworks.hand_crank": "Hand Crank",
+ "block.cogworks.shaft": "Shaft",
+ "block.cogworks.cogwheel": "Cogwheel",
+ "block.cogworks.large_cogwheel": "Large Cogwheel",
+ "block.cogworks.gearbox": "Gearbox",
+ "block.cogworks.clutch": "Clutch",
+ "block.cogworks.one_way_coupler": "One-Way Coupler",
+ "block.cogworks.water_wheel": "Water Wheel",
+ "block.cogworks.windmill": "Windmill",
+ "block.cogworks.flywheel": "Flywheel",
+ "block.cogworks.power_lamp": "Power Lamp"
+}

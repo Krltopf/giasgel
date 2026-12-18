@@ -1,0 +1,16 @@
+{
+ "variants": {
+  "axis=y": {
+   "model": "cogworks:block/flywheel"
+  },
+  "axis=z": {
+   "model": "cogworks:block/flywheel",
+   "x": 90
+  },
+  "axis=x": {
+   "model": "cogworks:block/flywheel",
+   "x": 90,
+   "y": 90
+  }
+ }
+}

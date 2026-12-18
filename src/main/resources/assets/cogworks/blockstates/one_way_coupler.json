@@ -1,0 +1,30 @@
+{
+ "variants": {
+  "facing=up": {
+   "model": "cogworks:block/one_way_coupler"
+  },
+  "facing=down": {
+   "model": "cogworks:block/one_way_coupler",
+   "x": 180
+  },
+  "facing=north": {
+   "model": "cogworks:block/one_way_coupler",
+   "x": 90
+  },
+  "facing=south": {
+   "model": "cogworks:block/one_way_coupler",
+   "x": 90,
+   "y": 180
+  },
+  "facing=east": {
+   "model": "cogworks:block/one_way_coupler",
+   "x": 90,
+   "y": 90
+  },
+  "facing=west": {
+   "model": "cogworks:block/one_way_coupler",
+   "x": 90,
+   "y": 270
+  }
+ }
+}

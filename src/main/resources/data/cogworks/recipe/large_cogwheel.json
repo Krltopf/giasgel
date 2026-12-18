@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "redstone",
+ "pattern": [
+  "PPP",
+  "PSP",
+  "PPP"
+ ],
+ "key": {
+  "P": "#minecraft:planks",
+  "S": "cogworks:shaft"
+ },
+ "result": {
+  "id": "cogworks:large_cogwheel",
+  "count": 1
+ }
+}

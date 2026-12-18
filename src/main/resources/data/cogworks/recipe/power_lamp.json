@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "redstone",
+ "pattern": [
+  "L",
+  "S"
+ ],
+ "key": {
+  "L": "minecraft:redstone_lamp",
+  "S": "cogworks:shaft"
+ },
+ "result": {
+  "id": "cogworks:power_lamp",
+  "count": 1
+ }
+}
