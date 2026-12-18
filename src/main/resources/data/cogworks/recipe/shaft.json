@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "redstone",
+ "pattern": [
+  "I",
+  "S",
+  "I"
+ ],
+ "key": {
+  "I": "minecraft:iron_ingot",
+  "S": "minecraft:stick"
+ },
+ "result": {
+  "id": "cogworks:shaft",
+  "count": 4
+ }
+}

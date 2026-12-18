@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "redstone",
+ "pattern": [
+  "S",
+  "R",
+  "I"
+ ],
+ "key": {
+  "S": "cogworks:shaft",
+  "R": "minecraft:redstone",
+  "I": "minecraft:iron_ingot"
+ },
+ "result": {
+  "id": "cogworks:one_way_coupler",
+  "count": 1
+ }
+}

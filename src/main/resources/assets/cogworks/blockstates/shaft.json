@@ -1,0 +1,16 @@
+{
+ "variants": {
+  "axis=y": {
+   "model": "cogworks:block/shaft"
+  },
+  "axis=z": {
+   "model": "cogworks:block/shaft",
+   "x": 90
+  },
+  "axis=x": {
+   "model": "cogworks:block/shaft",
+   "x": 90,
+   "y": 90
+  }
+ }
+}
